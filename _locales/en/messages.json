@@ -3,7 +3,7 @@
     "message": "Auto Link"
   },
   "extDesc": {
-    "message": "Intercept traffic to a configured address, convert the search term into a magnet / Baidu Pan link, and otherwise fall back to your custom search engine"
+    "message": "Intercept traffic to a configured address, convert the search term into a magnet link, or fall back to your custom search engine"
   },
 
   "popupSubtitle": { "message": "Paste a string to convert it into a link" },
